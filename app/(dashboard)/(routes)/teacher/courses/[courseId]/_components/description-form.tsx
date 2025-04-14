@@ -46,7 +46,7 @@ export const DescriptionForm=(
             resolver:zodResolver(formSchema),
             defaultValues:{
                 description: initialData?.description || ""
-            }
+            },
         });
 
         const {isSubmitting , isValid}=form.formState;
